@@ -5,7 +5,15 @@ This file provides repository-wide guidance to Codex when working with code in t
 
 ## KOS project route
 
-For architecture or project-decision questions, read `D:\Ranz Knowledge OS\02 - Projects\Active\Storyboard Automation v4\PROJECT-CONTEXT.md` and run `python "D:\Ranz Knowledge OS\00 - System\Automations\kos_graphify.py" query --project "Storyboard Automation v4" --question "<specific question>"` when KOS is available. Verify graph leads in this repository's source; a stale graph is unavailable until refreshed. After meaningful work, update that KOS project's `handoff.md` and draft decisions there for review. After code or Graphify configuration changes, separately run `python "D:\Ranz Knowledge OS\00 - System\Automations\kos_graphify.py" refresh --project "Storyboard Automation v4"` and check `status --project "Storyboard Automation v4"`. If KOS is inaccessible, continue from repository source and report the gap.
+Read `D:\Ranz Knowledge OS\AGENTS.md` and `D:\Ranz Knowledge OS\02 - Projects\Active\Storyboard Automation v4\PROJECT-CONTEXT.md` for active project work. Resume from `D:\Ranz Knowledge OS\02 - Projects\Active\Storyboard Automation v4\handoff.md`. KOS holds project notes and decisions; repository files are the code authority.
+
+Before broad source search for code, architecture, or decisions, run `python "D:\Ranz Knowledge OS\00 - System\Automations\kos_graphify.py" query --project "Storyboard Automation v4" --question "<specific question>"`. Verify important graph leads and explicit source references in repository files; stale graphs are unavailable.
+
+After code or Graphify configuration changes, use the same script to run `refresh --project "Storyboard Automation v4"`, then separately `status --project "Storyboard Automation v4"`. Changed KOS notes are read directly and need no re-index.
+
+After meaningful work, refresh the KOS handoff with current status, blockers, next action, and actual checks. Draft decisions or durable facts await approval before promotion. Keep older detail in linked dated history snapshots; do not create a second notes tree or load history automatically.
+
+Follow the KOS BrewedOps code workflow when relevant: meaningful failing check, implementation, code-structure where needed, scanloop, then local-panel greploop. Report incomplete checks. Local commits for completed code pieces are allowed after checks; pushes, publishing, remote configuration, and deployment require explicit user authorization. Use ship only for a requested deployment. If KOS is inaccessible, follow repository guidance and report the continuity gap.
 
 ## Working in Codex
 
