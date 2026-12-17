@@ -68,3 +68,8 @@ The old legacy selected run `4eb3ed23-823b-486e-94b0-adb06fd3bf74` is now termin
 No product source changed in this continuation; the 248-backend/17-browser/Vercel-build gates remain applicable to identical src/client/tests. New evidence is private under data/vercel-v7-approved-20261024.json, vercel-v7-storyboard-proof-20261024.json, vercel-v7-blueprint-proof-20261024.json and vercel-v7-browser-production-20261024.html.
 
 V7 remains open for the specific new-report acknowledgement/export and a successful supported legacy path. All three requested owner-approved actions and automatic audit dispatch are now verified. Unassessed brand fit and unrendered media must not be described as fully certified production output.
+
+
+## Final V7 acceptance — 2026-10-25
+
+Complete: owner-specific lantern acknowledgement/current API and browser export passed; report and NEEDS_REVIEW verdict unchanged. Stable sourced geometry Idea completed real selected generation 1/1, preserving evidence and validated reviews/frozen brief/unique identity. Controlled inactive-project rejection/retry and lease recovery verified. Isolated project is paused; Script remains Draft. Fresh 17 focused/248 backend/17 final browser/build gates pass; initial browser timing failure retained. See [final acceptance report](vercel-v7-acceptance-2026-10-25.md) for operating limits. Earlier pending checkpoints are superseded. No application/migration/push/deployment changes.

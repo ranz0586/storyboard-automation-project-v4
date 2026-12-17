@@ -18,3 +18,4 @@ test-results/
 .history/.env_20261006061934
 .history/.env_20261006073147
 /.history
+/graphify-out/cache
